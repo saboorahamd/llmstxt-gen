@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmstxt-gen"
+version = "0.1.0"
+description = "Generate an llms.txt file for any website. No dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Saboor Ahmad" }]
+keywords = ["llms.txt", "seo", "geo", "aeo", "ai-search", "sitemap"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+
+[project.scripts]
+llmstxt-gen = "llmstxt_gen.cli:main"
+
+[tool.setuptools]
+packages = ["llmstxt_gen"]
